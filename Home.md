@@ -1,3 +1,2 @@
-Welcome to the browser-technologies-2122 wiki!
 
-Klik hier als je mijn proces wilt lezen.
+:chart_with_upwards_trend: Klik hier als je mijn proces wilt lezen. 
