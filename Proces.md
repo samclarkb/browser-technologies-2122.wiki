@@ -5,7 +5,11 @@ Aangezien de korte tijd die we voor dit vak krijgen heb ik voor een relatief vei
 
 Vervolgens ben ik begonnen met het aan de praat krijgen van een eigen server. Omdat we hier met PWA al mee bezig zijn geweest ging dit erg gemakkelijk. Wanneer ik dit gedaan had kon ik beginnen met het maken van de enquete. Ik ben begonnen met het maken van aparte pagina's per onderwerp. Vervolgens ben ik die pagina's gaan vullen met forms. In eerste instantie vond ik de formulieren erg onleesbaar:
 
-<img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/versie0.9.jpg' width='750px'/>
+<img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/versie0.9.png' width='500px'/>
+
+Na het toevoegen van fieldset en break rules zien de formulieren er, naar mijn mening, een stuk leesbaarder uit. Ik heb vervolgens ook de requierd property meegegeven aan alle inputs, zodat de gebruiker verplicht is om het formulier volledig in te vullen. Na deze aanpassingen ziet het formulier er zo uit:
+
+<img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/versie1.0.png' width='500px'/>
 
 
 
