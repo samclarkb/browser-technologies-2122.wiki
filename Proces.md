@@ -13,4 +13,28 @@ Na het toevoegen van fieldset en break rules zien de formulieren er, naar mijn m
 
 
 
+Ik heb geprobeerd om de submit buttons te verbergen wanneer de input velden nog leeg staan. Dit heb ik in eerste instantie geprobeerd met de onderstaande code, dit werkt helaas niet 
+
+``` JS
+
+const button = document.querySelector('form button')
+const input = document.querySelector('input button')
+
+const enable = () => {
+	if (input != '') {
+		button.disabled = false
+	}
+}
+
+const disable = () => {
+	button.disabled = true
+}
+
+disable()
+enable()
+
+```
+
+
+
 ## Week 2
