@@ -34,6 +34,15 @@ disable()
 enable()
 
 ```
+Na redelijk wat moeite is het me gelukt om de button uitgeschakeld te laten voordat de gebruiker het gehele formulier heeft ingevuld. Alleen raadde Peter Paul mij af om hier gebruik van te maken. Hij pleite dat feed forward niet nodig is voor een positievere gebruikservaring. En aangezien hij hier meer verstand van heeft dan ik zelf, volg ik zijn advies op.
+
+``` JS
+const form = document.querySelector('form')
+
+form.addEventListener('input', () => {
+	document.querySelector('button').disabled = !form.checkValidity()
+})
+```
 
 
 
