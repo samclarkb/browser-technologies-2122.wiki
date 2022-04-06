@@ -56,3 +56,17 @@ Ik hoorde verschillende verhalen over dat input type='date' niet op ieder device
    <input type="date" name='date2' value="<%= CSS ? CSS.date2 : '' %>" required>
 </div>
 ```
+Tijdens het testen van mijn app op een oude I pod, kwam ik erachter dat de HTML property 'required' ook niet in iedere browser wordt ondersteund. Wanneer ik op 'volgende' drukte, ging de applicatie door naar de volgende pagina zonder dat ik alles had ingevuld. Hiervoor heb ik een functie in Javascript geschreven. De functie laat een alert met daarin: 'Je hebt nog niet alles ingevuld' zien, wanneer de property required niet is ondersteund.
+
+```js
+const empty = () => {
+	input.forEach(input => { // Loopt door iedere input
+		if (input.value.length == 0) { // als het input veld leeg is
+			form.addEventListener('submit', () => {
+				alert('Je hebt nog niet alles ingevuld') // Dit krijgt de gebruiker te zien 
+                window.location
+			})
+		}
+	})
+}
+```
