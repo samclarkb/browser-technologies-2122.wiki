@@ -70,3 +70,30 @@ const empty = () => {
 	})
 }
 ```
+Op een gegeven moment vond ik dat het tijd was om de pleasurable layer aan te vullen op de applicatie. Naar mijn idee werken de core en de extra functionaliteiten, alleen vind ik dat de de enquete nog geen aangenaam uiterlijk heeft. Om die pleasurable laag toe te voegen. Wil ik wat interactie, styling en animaties toe voegen. En omdat ik me nog steeds wil focussen op progressive enhancement, is het mijn bedoeling om zo veel mogelijk, het liefst alles, met CSS te schrijven.
+
+Before:
+
+<img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/formBefore.png' width='500px'/>
+
+Iets wat me is bij gebleven van CSS to the rescue is de Adjacent sibling selector. Met deze CSS selector kan je door een html element aan te roepen het eerst volgende HTML element stijlen. Omdat het een vrij onbekende selector is was ik bang dat deze selector niet in iedere browser werd ondersteund, maar tot mijn verbazing wordt deze selector overal ondersteund. Ik heb deze selector gebruikt om mijn label te stijlen op het moment wanneer de focus en/of de valid state is toegepast op het input veld. 
+
+Ik heb ook een check sign ingevoerd, zodat de gebruiker te zien krijgt dat het input veld valide is. Dit heb ik gedaan door op het label een after te zetten met daarin het check logo. Deze ::after zet ik op display none, zodat hij normaliter niet getoond wordt. Wanneer het het input veld valide is wordt de display veranderd naar block i.p.v. none.
+
+``` CSS
+#home form fieldset div label::before {
+	content: '\2713';
+	color: green;
+	display: none;
+	transform: translate(19em, 1em);
+}
+
+#home input:valid + label::before {
+	display: block;
+}
+```
+Er is geen Javascript aan te pas gekomen en daar ben ik erg blij mee. Dus mocht de gebruiker geen Javascript tot zijn beschikking hebben, werken de animaties, styling en interactie nog steeds. En buiten de ::before en ::after selectors werken de meeste selectors op alle browsers.  
+
+After:
+
+<img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/formAfter.png' width='350px'/>
