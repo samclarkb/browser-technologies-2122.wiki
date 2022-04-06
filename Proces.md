@@ -46,7 +46,7 @@ form.addEventListener('input', () => {
 
 
 
-## Week 2 & week 3
+## Week 2 & 3
 
 Ik hoorde verschillende verhalen over dat input type='date' niet op ieder device wordt ondersteund. Na op Can i use te kijken kwam ik er inderdaad achter dat niet het niet overal werd ondersteund. Naar aanleiding van dit probleem heb ik aan Peter Paul gevraagd of er een manier is om HTML elementen af te vangen. Hij vroeg aan mij of ik wist wat er gebeurde op de browser waar input type='date' niet wordt ondersteund. Om eerlijk te zijn wist ik het niet maar ging ik er vanuit dat hij het niet zou doen. Ik heb vervolgens binnen de input de type een willekeurige naam gegeven en tot mijn verbazing veranderd de input gewoon in een input type='text'. 
 
