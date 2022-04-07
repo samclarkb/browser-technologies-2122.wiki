@@ -97,3 +97,5 @@ Er is geen Javascript aan te pas gekomen en daar ben ik erg blij mee. Dus mocht 
 After:
 
 <img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/formAfter.png' width='350px'/>
+
+Als extra 'fallback' heb ik mijn Javascript file omgezet naar ES5 in plaats van ES6. Dit heb ik gedaan omdat ES5 overal ondersteund wordt en ES6 niet. Ik heb alle const en let veranderd naar var en ik heb alle arrow functions vervangen door 'normale' functions.
