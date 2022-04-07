@@ -99,3 +99,18 @@ After:
 <img src='https://github.com/samclarkb/browser-technologies-2122/blob/main/public/images/formAfter.png' width='350px'/>
 
 Als extra 'fallback' heb ik mijn Javascript file omgezet naar ES5 in plaats van ES6. Dit heb ik gedaan omdat ES5 overal ondersteund wordt en ES6 niet. Ik heb alle const en let veranderd naar var en ik heb alle arrow functions vervangen door 'normale' functions.
+
+Omdat forEach minder vaak wordt ondersteund dan een for loop, heb ik de forEach omgezet naar een for loop. De onderstaande code laat zien hoe ik dat gedaan hebt.
+
+``` js
+function empty() {
+	form.addEventListener('submit', function (event) {
+		for (var i = 0; i < input.length; i++) {
+			if (input[0].value.length == 0) {
+				event.preventDefault()
+				alert('Nog niet alle velden zijn ingevuld')
+			}
+		}
+	})
+}
+```
